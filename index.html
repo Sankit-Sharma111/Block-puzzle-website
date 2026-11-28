@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#172a6b">
+<title>Color Block — Official Website</title>
+<style>
+:root{--bg:#101d4b;--panel:#192e70;--panel2:#12245c;--blue:#4ce0f9;--muted:#c2d1ff;--orange:#ff9e1b;--green:#19c765}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 50% 0%,#2948a8 0,#172a6b 45%,#101d4b 100%);color:#fff;font-family:system-ui,-apple-system,Segoe UI,sans-serif;line-height:1.6}
+a{color:inherit}.wrap{width:min(940px,92%);margin:auto}.nav{display:flex;justify-content:space-between;align-items:center;padding:20px 0;gap:16px}.brand{font-size:1.3rem;font-weight:900;color:var(--blue);letter-spacing:.4px}.navlinks{display:flex;gap:18px;flex-wrap:wrap}.navlinks a{text-decoration:none;color:#e3eaff;font-weight:650;font-size:.94rem}.navlinks a:hover{color:var(--blue)}
+.hero{text-align:center;padding:66px 12px 58px}.eyebrow{color:#ffca28;font-weight:800;letter-spacing:2px;text-transform:uppercase;font-size:.78rem}.hero h1{font-size:clamp(2.3rem,7vw,4.3rem);line-height:1.08;margin:12px 0;color:white}.hero p{max-width:600px;margin:16px auto 26px;color:var(--muted);font-size:1.08rem}.actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}.btn{display:inline-block;text-decoration:none;border:0;border-radius:13px;padding:12px 20px;font-weight:800;cursor:pointer}.primary{background:linear-gradient(#ffb83d,#f58200);box-shadow:0 4px 0 #a94e00;color:white}.secondary{background:#203d96;border:1px solid #5272db;color:white}
+section{padding:44px 0;scroll-margin-top:18px}.section-title{text-align:center;margin:0 0 8px;font-size:1.8rem}.section-sub{text-align:center;color:var(--muted);margin:0 auto 26px;max-width:620px}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}.card{background:linear-gradient(145deg,#1c347d,#14265f);border:1px solid #3556b6;border-radius:18px;padding:22px;box-shadow:0 10px 24px #07143b55}.card .emoji{font-size:1.8rem}.card h3{margin:8px 0 4px}.card p{margin:0;color:var(--muted);font-size:.94rem}.faq-list{max-width:760px;margin:auto}.faq{background:#182b6e;border:1px solid #3556b6;border-radius:14px;margin:10px 0;overflow:hidden}.faq summary{padding:16px 18px;cursor:pointer;font-weight:750;list-style:none;display:flex;justify-content:space-between;gap:12px}.faq summary::-webkit-details-marker{display:none}.faq summary:after{content:"＋";color:var(--blue)}.faq[open] summary:after{content:"−"}.answer{padding:0 18px 17px;color:var(--muted)}
+.form{max-width:620px;margin:auto;background:#182b6e;border:1px solid #3556b6;border-radius:18px;padding:22px}.form textarea{width:100%;min-height:140px;resize:vertical;background:#101f52;border:1px solid #4968ca;border-radius:12px;padding:14px;color:white;font:inherit;outline:none}.form textarea:focus{border-color:var(--blue)}.form button{width:100%;margin-top:12px;background:linear-gradient(#2ce673,#15b853);box-shadow:0 4px 0 #0c7a35;color:white}.note,.status{color:var(--muted);font-size:.88rem}.status{margin-top:10px}.socials{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}.socials a{padding:13px 20px;border-radius:13px;text-decoration:none;font-weight:800}.wa{background:#16a85a}.ig{background:linear-gradient(110deg,#7b35c8,#e13d79,#f39b35)}
+footer{border-top:1px solid #ffffff22;margin-top:30px;padding:24px 0;color:#aebff2;text-align:center;font-size:.88rem}footer a{color:var(--blue);text-decoration:none}
+@media(max-width:560px){.nav{align-items:flex-start;flex-direction:column}.navlinks{gap:12px}.hero{padding-top:44px}.form{padding:16px}}
+</style>
+</head>
+<body>
+<header class="wrap nav">
+  <a class="brand" href="#home" style="text-decoration:none">COLOR BLOCK</a>
+  <nav class="navlinks" aria-label="Main navigation">
+    <a href="#home">Home</a><a href="#faq">FAQ & Help</a><a href="#feedback">Feedback</a><a href="#community">Community</a>
+  </nav>
+</header>
+<main>
+  <div class="wrap hero" id="home">
+    <div class="eyebrow">Official Game Website</div>
+    <h1>Think. Place. Clear.<br>Enjoy the challenge.</h1>
+    <p>Welcome to the Color Block player hub. Find answers, share feedback, and stay connected with the community.</p>
+    <div class="actions"><a class="btn primary" href="#faq">Get Help</a><a class="btn secondary" href="#community">Join Community</a></div>
+  </div>
+  <section class="wrap" aria-label="Quick links">
+    <h2 class="section-title">Player Support</h2><p class="section-sub">Everything you need, in one place.</p>
+    <div class="cards">
+      <a class="card" href="#faq" style="text-decoration:none"><div class="emoji">📖</div><h3>FAQs & Help</h3><p>Learn the rules and find answers to common questions.</p></a>
+      <a class="card" href="#feedback" style="text-decoration:none"><div class="emoji">✉️</div><h3>Send Feedback</h3><p>Report an issue or share an idea to improve the game.</p></a>
+      <a class="card" href="#community" style="text-decoration:none"><div class="emoji">🌐</div><h3>Community</h3><p>Follow game updates and announcements.</p></a>
+    </div>
+  </section>
+  <section class="wrap" id="faq">
+    <h2 class="section-title">FAQs & Help</h2><p class="section-sub">Quick answers to common questions about Color Block.</p>
+    <div class="faq-list">
+      <details class="faq"><summary>How is my score saved?</summary><div class="answer">Your high score is saved locally on your device. If you clear the app's storage or uninstall the game, locally saved progress may be lost.</div></details>
+      <details class="faq"><summary>What should I do if the game lags?</summary><div class="answer">Try closing unused background apps and restarting the game. Also make sure your device has enough free storage and that the game is updated.</div></details>
+      <details class="faq"><summary>What is the objective of the game?</summary><div class="answer">Drag and drop the colored blocks onto the grid. Complete a full horizontal or vertical line to clear it and earn points.</div></details>
+      <details class="faq"><summary>How can I get a higher score?</summary><div class="answer">Plan placements ahead and look for opportunities to clear more than one line in a single move. Multiple-line clears can build combos.</div></details>
+    </div>
+  </section>
+  <section class="wrap" id="feedback">
+    <h2 class="section-title">Send Feedback</h2><p class="section-sub">Found a bug or have an idea? Send a message directly from this page.</p>
+    <form class="form" id="feedbackForm">
+      <textarea id="feedbackText" maxlength="3000" placeholder="Write your feedback here..." required></textarea>
+      <p class="note">Please don't include passwords or other sensitive information.</p>
+      <button class="btn" type="submit" id="sendBtn">Send Feedback</button>
+      <div class="status" id="feedbackStatus" role="status" aria-live="polite"></div>
+    </form>
+  </section>
+  <section class="wrap" id="community">
+    <h2 class="section-title">Join Our Community</h2><p class="section-sub">Follow us for game updates, news, and announcements.</p>
+    <div class="socials">
+      <a class="wa" href="PASTE_YOUR_WHATSAPP_CHANNEL_LINK_HERE" target="_blank" rel="noopener noreferrer">💬 WhatsApp Channel</a>
+      <a class="ig" href="https://instagram.com/sankit_sharma0" target="_blank" rel="noopener noreferrer">📸 Instagram</a>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap">© <span id="year"></span> Color Block. All rights reserved. <span>·</span> <a href="#faq">Help & Support</a></div></footer>
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+document.getElementById('feedbackForm').addEventListener('submit', async (event) => {
+  event.preventDefault();
+  const text = document.getElementById('feedbackText').value.trim();
+  const status = document.getElementById('feedbackStatus');
+  const button = document.getElementById('sendBtn');
+  if (!text) { status.textContent = 'Please write a message first.'; return; }
+  button.disabled = true; button.textContent = 'Sending...'; status.textContent = '';
+  try {
+    const response = await fetch('https://formsubmit.co/ajax/sankits041@gmail.com', {
+      method: 'POST',
+      headers: {'Content-Type':'application/json','Accept':'application/json'},
+      body: JSON.stringify({name:'Color Block Website Visitor', message:text, _subject:'New Color Block Game Feedback'})
+    });
+    const result = await response.json();
+    if (!response.ok || result.success !== 'true') throw new Error('Could not submit');
+    document.getElementById('feedbackText').value = '';
+    status.textContent = '🎉 Thank you! Your feedback has been submitted.';
+  } catch (error) {
+    status.textContent = 'Could not send feedback. Please check your internet connection and try again.';
+  } finally { button.disabled = false; button.textContent = 'Send Feedback'; }
+});
+</script>
+</body>
+</html>
